@@ -1,0 +1,257 @@
+/* ---------- General ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #fff6eb;
+  color: #2e2e2e;
+  overflow-x: hidden;
+}
+
+/* ---------- Header ---------- */
+header {
+  width: 100%;
+  padding: 10px 60px;
+  background: #1b1b1b;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.3);
+}
+
+.logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+}
+
+.logo img {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #ff7b00;
+  transition: transform 0.3s ease;
+}
+
+.logo img:hover {
+  transform: scale(1.05);
+}
+
+.logo span {
+  color: #ff7b00;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-align: center;
+  letter-spacing: 1px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #f1f1f1;
+  font-weight: 500;
+  padding: 8px 12px;
+  border-radius: 6px;
+  transition: color 0.3s, background 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+  color: #fff;
+  background-color: #ff7b00;
+}
+
+/* ---------- Hero Section ---------- */
+.hero {
+  text-align: center;
+  padding: 40px 40px 60px;
+}
+
+.hero h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  color: #1b1b1b;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.hero h1 span {
+  color: #ff7b00;
+}
+
+.hero p {
+  max-width: 650px;
+  margin: 8px auto 0 auto;
+  color: #555;
+  font-size: 1.1rem;
+  line-height: 1.5;
+}
+
+.underline {
+  width: 120px;
+  height: 4px;
+  background: #ff7b00;
+  margin: 20px auto 40px;
+}
+
+/* ---------- Food Gallery ---------- */
+.food-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  padding: 30px 20px 70px;
+}
+
+/* ---------- Individual Food Card ---------- */
+.food-card {
+  width: 360px;
+  background: #fff;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+  transition: transform 0.3s, box-shadow 0.3s;
+  text-align: center;
+  position: relative;
+}
+
+.food-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 35px rgba(0,0,0,0.3);
+}
+
+.food-card img {
+  width: 100%;
+  height: 270px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease, filter 0.3s;
+  transform-origin: center center;
+  margin-bottom: 18px; 
+}
+
+.food-card:hover img {
+  transform: scale(1.08);
+  filter: brightness(1.05);
+}
+
+/* ---------- Food Info ---------- */
+.food-info {
+  padding: 10px 20px 25px; 
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.food-info .badges {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+  flex-wrap: wrap;
+}
+
+.food-info .badges span {
+  background: #ff7b00;
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 4px 9px;
+  border-radius: 12px;
+}
+
+.food-info h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #1b1b1b;
+  margin: 6px 0 6px 0;
+}
+
+.food-info p {
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.4;
+  margin: 0 0 10px 0;
+  word-wrap: break-word;
+}
+
+.food-info .price {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #ff7b00;
+  margin-top: 6px;
+  transition: transform 0.3s, color 0.3s;
+}
+
+.food-card:hover .price {
+  color: #ff9b3a;
+  transform: scale(1.05);
+}
+
+/* ---------- Footer ---------- */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #1b1b1b;
+  color: #ccc;
+  font-size: 0.9rem;
+  margin-top: 80px;
+}
+
+footer nav a {
+  color: #ccc;
+  text-decoration: none;
+  margin: 0 5px;
+}
+
+footer nav a:hover {
+  color: #ff7b00;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .hero h1 {
+    font-size: clamp(1.5rem, 6vw, 2rem);
+  }
+
+  .food-gallery {
+    gap: 20px;
+  }
+
+  .food-card {
+    width: 90%;
+  }
+}
+
+
+
+
+
+
+
+
+
